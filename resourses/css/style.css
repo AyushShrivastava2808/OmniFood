@@ -518,3 +518,102 @@ footer p{
 .social-links li a:visited{
     font-size: 160%;
 }
+
+html{
+    scroll-behavior: smooth;
+}
+
+@keyframes fadePage{
+    from{
+        opacity:0;
+        transform: translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+body{
+    animation: fadePage 0.8s ease;
+}
+
+a,
+button,
+.btn,
+.plan-box,
+.box,
+.meal-photo img,
+.main-nav li a,
+input,
+textarea,
+select{
+    transition: all 0.3s ease;
+}
+
+.btn:hover,
+input[type=submit]:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.plan-box:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.box:hover{
+    transform: translateY(-5px);
+}
+
+.meal-photo img{
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.meal-photo img:hover{
+    transform: scale(1.07);
+}
+
+.main-nav li a:hover{
+    transform: translateY(-2px);
+}
+
+.box img:hover{
+    transform: scale(1.05);
+}
+
+input[type=text]:focus,
+input[type=email]:focus,
+textarea:focus,
+select:focus{
+    outline: none;
+    border-color: #e67e22;
+    box-shadow: 0 0 8px rgba(230,126,34,0.4);
+}
+
+.reveal{
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  will-change: opacity, transform;
+}
+
+.reveal.show{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-stagger > *{
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.75s ease, transform 0.75s ease;
+}
+.reveal-stagger.show > *{
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-stagger.show > *:nth-child(1){ transition-delay: 0.05s; }
+.reveal-stagger.show > *:nth-child(2){ transition-delay: 0.12s; }
+.reveal-stagger.show > *:nth-child(3){ transition-delay: 0.19s; }
+.reveal-stagger.show > *:nth-child(4){ transition-delay: 0.26s; }
+
