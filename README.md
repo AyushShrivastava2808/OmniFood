@@ -4,6 +4,8 @@ OmniFood is a modern and responsive food delivery website designed to provide us
 
 The project focuses on a clean user interface, responsive design, smooth scrolling, interactive animations, food showcases, customer testimonials, pricing plans, and a contact form.
 
+Product is live at : https://ayushshrivastava2808.github.io/Food-Delivery-Website/
+
 ---
 
 ## 📌 Project Overview
