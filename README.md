@@ -1,6 +1,6 @@
 # 🍽️ OmniFood — Healthy Meals Delivered
 
-OmniFood is a modern and responsive food delivery website designed to provide users with a simple, attractive, and user-friendly experience for discovering and ordering healthy meals.
+OmniFood is a Premium and responsive food delivery website designed to provide users with a simple, attractive, and user-friendly experience for discovering and ordering healthy meals.
 
 The project focuses on a clean user interface, responsive design, smooth scrolling, interactive animations, food showcases, customer testimonials, pricing plans, and a contact form.
 
